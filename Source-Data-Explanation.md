@@ -1,4 +1,4 @@
-# Source Data
+# Source Data Explanation
 Task-Me-Anything comprises various types of source data, including: 
 * 2D images
 * 3D assets
@@ -6,7 +6,7 @@ Task-Me-Anything comprises various types of source data, including:
 * Human annotations detailing angles, materials, colors, and shapes of 3D objects. 
 * A taxonomy that reflects the relationships between different concepts within the source data.
 
-In this document, we provide an overview of source data in `TaskMeAnything/annotations` folders.
+In this document, we provide an explanation of source data in `TaskMeAnything/annotations` folders.
 
 
 ## Annotations
